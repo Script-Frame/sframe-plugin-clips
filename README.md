@@ -8,11 +8,11 @@ Text, stickers, filters, effects and transitions for the SFrame timeline.
 https://github.com/Script-Frame/sframe-plugin-clips
 ```
 
-Paste this URL into **Settings → Plugins → Add plugin**, then select **Download**.
+Enable **SFrame Clips** in **Settings → Plugins → Built-in**. If it is missing, use **Add plugin** with the URL above.
 
 ## Usage
 
-Open **Library**, choose a [preset](plugin.json) and drag it onto the timeline.
+Open **Library**, download a [preset](plugin.json) and drag it onto the timeline.
 
 ## Links
 
